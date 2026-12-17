@@ -26,4 +26,24 @@ This repository is my digital project portfolio for **Project Studio (B.Tech. Se
 - **Learning Outcome:** Learned to separate raw input tables from formula-driven calculation and summary sheets so KPIs and charts stay accurate with zero formula errors.
 - **Files:** [Excel Workbook](PBL-2-MS-EXCEL/Excel-Workbook/PBL-II_AdityaSingh_BETN1CS26061.xlsx) | [PDF Version](PBL-2-MS-EXCEL/PDF/PBL-II_AdityaSingh_BETN1CS26061.pdf) | [Reflection](PBL-2-MS-EXCEL/Reflection/PBL-II_Reflection_AdityaSingh_BETN1CS26061.docx) | [Screenshots](PBL-2-MS-EXCEL/Screenshots/)
 
+## 5. PBL-III – HTML/CSS (CampusConnect Static Website)
+- **Objective:** Design and test a responsive multi-page static websit using semantic HTML5 and external CSS3.
+- **Problem / Theme:** Student Life — creating an easy-to-navigate information portal (`CampusConnect`) for first-year and current students.
+- **Technologies Used:** HTML5, CSS3 (CSS Grid, Flexbox, custom properties, media queries, `:focus-visible`).
+- **Website Features:** 5 interconnected pages (`index.html`, `about.html`, `services.html`, `events.html`, `contact.html`), shared external stylesheet (`css/style.css`), local offline images (`images/`), skip-to-content link, responsive desktop & mobile layouts, and demonstration feedback form.
+- **Learning Outcome:** Learned how to plan site navigation, separate content from presentation via an external stylesheet, and test cross-viewport layouts and image loading in a real browser.
+- **Files:** [Home Page](PBL-3-HTML-CSS/index.html) | [Stylesheet](PBL-3-HTML-CSS/css/style.css) | [Project Report](PBL-3-HTML-CSS/PBL_III_Project_Report.pdf) | [Screenshots](PBL-3-HTML-CSS/Screenshots/)
+
+## 6. Skills Developed
+- **Document Design (MS Word):** Styles, automatic Table of Contents, structured tables, callout boxes, watermarks, headers/footers and pagination.
+- **Data Analysis (MS Excel):** Schema design, cross-sheet formulas, conditional logic, summary KPIs, data visualization charts and data-backed interpretation.
+- **Web Design (HTML5 & CSS3):** Semantic landmarks, responsive CSS Grid/media queries, accessibility (`:focus-visible`, `alt` text, skip links) and browser testing.
+- **Version Control & Portfolio Management (Git & GitHub):** Repository setup, logical folder organization, incremental commits and technical documentation.
+
+## 7. Challenges Faced
+- Keeping formatting, page numbers and Table of Contents synchronized across edits in MS Word.
+- Designing Excel pass/fail logic that checks individual subject minimums rather than overall percentage alone.
+- Detecting and fixing a broken remote image (`HTTP 404`) and a footer flex-wrap alignment issue in CampusConnect during browser testing.
+
+
 
