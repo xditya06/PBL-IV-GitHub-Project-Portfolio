@@ -18,3 +18,11 @@ This repository is my digital project portfolio for **Project Studio (B.Tech. Se
 - **Learning Outcome:** Learned how planning audience and structure first, and using consistent Styles rather than manual formatting, keeps a multi-page document clean and easy to maintain.
 - **Files:** [Word Document](PBL-1-MS-WORD/Final-Document/PBL-I_AdityaSingh_BETN1CS26061.docx) | [PDF Version](PBL-1-MS-WORD/PDF/PBL-I_AdityaSingh_BETN1CS26061.pdf) | [Reflection](PBL-1-MS-WORD/Reflection/PBL-I_Reflection_AdityaSingh_BETN1CS26061.docx) | [Screenshots](PBL-1-MS-WORD/Screenshots/)
 
+## 4. PBL-II – MS Excell (Student Marks & Performance Analysis)
+- **Objective:** Organize a real-life dataset in MS Excell, apply dynamic formulas and derive meaningful observations.
+- **Problem / Theme:** Student Performance — analyzing semester marks and attendance for 25 B.Tech. CSE students across 5 subjects.
+- **Data Used:** 5-sheet workbook (`Introduction`, `Raw Data`, `Calculations`, `Analysis`, `Summary`) with subject marks out of 100 and attendance percentage.
+- **Analysis:** Used `SUM`, `AVERAGE`, `MAX`, `MIN`, `COUNT`, `COUNTIF`, `COUNTIFS`, `AVERAGEIF`, nested `IF`, `RANK` and `INDEX/MATCH` along with Bar and Pie charts.
+- **Files:** [Excel Workbook](PBL-2-MS-EXCEL/Excel-Workbook/PBL-II.xlsx) | [PDF Version](PBL-2-MS-EXCEL/PDF/PBL-II_AdityaSingh_BETN1CS26061.pdf) | [Reflection](PBL-2-MS-EXCEL/Reflection/PBL-II_Reflection_AdityaSingh_BETN1CS26061.docx) | [Screenshots](PBL-2-MS-EXCEL/Screenshots/)
+
+
